@@ -24,14 +24,15 @@ motor_assistant/
 git clone https://github.com/Magicgravel/motor_assistant.git
 cd motor_assistant
 
-python -m venv venv
+# 需要使用 Python 3.9+
+python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 ```
 
 ### 1. 启动
 ```bash
-python main.py
+python3 main.py
 ```
 
 ---
